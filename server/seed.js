@@ -12,7 +12,7 @@ import Contact from './models/Contact.js';
 
 const seedData = async () => {
   try {
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/portfolio');
+    await mongoose.connect(process.env.MONGODB_URI || 'mongodb+srv://sakith:1234@cluster0.c21zr64.mongodb.net/?appName=Cluster0');
     console.log('Connected to MongoDB');
 
     // Clear existing data
